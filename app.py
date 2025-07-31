@@ -30,4 +30,4 @@ iface = gr.Interface(
     allow_flagging="never"
 )
 
-iface.launch(share=True)
+iface.launch()
