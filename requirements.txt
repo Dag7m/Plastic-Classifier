@@ -1,4 +1,4 @@
-tensorflow==2.14.0
+tensorflow==2.18.0
 gradio==4.25.0
 numpy
 Pillow
