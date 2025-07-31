@@ -1,4 +1,5 @@
 tensorflow==2.18.0
 gradio==4.44.1
+gradio_client==1.11.0
 numpy
 Pillow
