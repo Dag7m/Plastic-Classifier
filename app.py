@@ -55,7 +55,7 @@ if st.button("🔍 Classify", disabled=classify_disabled):
             pred_dict = {class_names[i]: float(predictions[i]) for i in range(len(class_names))}
 
             # Display results
-            st.subheader("📊 Prediction Probabilities")
+            st.subheader("Prediction Probabilities")
             st.bar_chart(pred_dict)
 
             predicted_class = class_names[np.argmax(predictions)]
