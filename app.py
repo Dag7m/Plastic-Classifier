@@ -30,4 +30,4 @@ iface = gr.Interface(
     allow_flagging="never"
 )
 
-iface.launch(server_name="0.0.0.0", server_port=7860)
+iface.launch(server_name="0.0.0.0", server_port=7860, share=False)
