@@ -2,6 +2,8 @@ import gradio as gr
 import tensorflow as tf
 import numpy as np
 from PIL import Image
+import os
+
 
 # Load model
 model = tf.keras.models.load_model("plastic_classifier.h5", compile=False)
@@ -30,4 +32,7 @@ iface = gr.Interface(
     allow_flagging="never"
 )
 
-iface.launch(server_name="0.0.0.0", server_port=7860, share=False)
+iface.launch(
+    server_name="0.0.0.0",
+    server_port=int(os.environ.get("PORT", 7860))
+)
