@@ -26,7 +26,8 @@ iface = gr.Interface(
     inputs=gr.Image(type="pil"),
     outputs=gr.Label(num_top_classes=4),
     title="Plastic Classifier",
-    description="Upload an image of plastic to classify it into HDPE, LDPA, PET, or PP."
+    description="Upload an image of plastic to classify it into HDPE, LDPA, PET, or PP.",
+    allow_flagging="never"
 )
 
 iface.launch()
