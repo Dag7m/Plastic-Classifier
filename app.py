@@ -4,7 +4,7 @@ import numpy as np
 from PIL import Image
 
 # Load model
-model = tf.keras.models.load_model("plastic_classifier.h5")
+model = tf.keras.models.load_model("plastic_classifier.h5", compile=False)
 class_names = ['HDPE', 'LDPA', 'PET', 'PP']
 
 # Preprocess function
