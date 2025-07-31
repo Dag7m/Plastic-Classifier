@@ -1,9 +1,8 @@
-# app.py
 import gradio as gr
 import tensorflow as tf
 import numpy as np
 from PIL import Image
-import os
+
 
 # Load model
 model = tf.keras.models.load_model("plastic_classifier.h5", compile=False)
@@ -32,5 +31,4 @@ iface = gr.Interface(
     allow_flagging="never"
 )
 
-# Launch with default settings
 iface.launch()
