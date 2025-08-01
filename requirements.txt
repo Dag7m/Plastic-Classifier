@@ -1,4 +1,4 @@
-tensorflow>=2.18.0
-streamlit
+tensorflow==2.18.0
+streamlit==1.33.0
 numpy
-Pillow
+Pillow==10.2.0

@@ -25,7 +25,7 @@ clicked = st.button("Classify")
 # Show thumbnail immediately after upload
 if uploaded_file:
     try:
-        image = Image.open(uploaded_file)
+        image = Image.open(uploaded_file).convert("RGB")
         st.write("now something is here.")
         st.image(image, caption="Image Preview", use_column_width=False, width=200)
     except Exception as e:
