@@ -16,7 +16,7 @@ st.title("Plastic Classifier")
 st.markdown("Upload a plastic image to classify it into HDPE, LDPA, PET, or PP.")
 
 # Upload image with label changing from "Browse" to "Replace file"
-uploaded_file = st.file_uploader("Upload or replace an image", type=["jpg", "jpeg", "png"])
+uploaded_file = st.file_uploader("Upload or replace an image")
 
 # Always show the button — enable it only if file is uploaded
 # classify_disabled = uploaded_file is None
@@ -39,7 +39,7 @@ if uploaded_file and clicked:
         image_resized = image.resize((256, 256))
         image_array = np.array(image_resized) / 255.0
         image_array = np.expand_dims(image_array, axis=0)
-
+        st.write("")
         predictions = model.predict(image_array)[0]
         pred_dict = {class_names[i]: float(predictions[i]) for i in range(len(class_names))}
 
