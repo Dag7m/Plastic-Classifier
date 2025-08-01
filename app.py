@@ -20,7 +20,7 @@ uploaded_file = st.file_uploader("Upload or replace an image", type=["jpg", "jpe
 
 # Always show the button — enable it only if file is uploaded
 classify_disabled = uploaded_file is None
-clicked = st.button("Classify", disabled=classify_disabled)
+clicked = st.button("Classify")
 
 # Show thumbnail immediately after upload
 if uploaded_file:
