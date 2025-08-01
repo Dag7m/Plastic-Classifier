@@ -19,7 +19,7 @@ st.markdown("Upload a plastic image to classify it into HDPE, LDPA, PET, or PP."
 uploaded_file = st.file_uploader("Upload or replace an image", type=["jpg", "jpeg", "png"])
 
 # Always show the button — enable it only if file is uploaded
-classify_disabled = uploaded_file is None
+# classify_disabled = uploaded_file is None
 clicked = st.button("Classify")
 
 # Show thumbnail immediately after upload
@@ -29,6 +29,9 @@ if uploaded_file:
         st.image(image, caption="Image Preview", use_column_width=False, width=200)
     except Exception as e:
         st.error(f"Failed to load image: {e}")
+
+if clicked and not uploaded_file:
+    st.write("You clicked the button.")
 
 # Predict if button is clicked and file is uploaded
 if uploaded_file and clicked:
