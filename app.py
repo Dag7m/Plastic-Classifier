@@ -26,6 +26,7 @@ clicked = st.button("Classify")
 if uploaded_file:
     try:
         image = Image.open(uploaded_file).convert("RGB")
+        st.write("now something is here.")
         st.image(image, caption="Image Preview", use_column_width=False, width=200)
     except Exception as e:
         st.error(f"Failed to load image: {e}")
